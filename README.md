@@ -10,6 +10,14 @@
 
 A one-page resume for undergraduate students applying for research and lab positions. Lists an objective, education, relevant coursework, school projects, work experience, skills and activities, and references in plain bold-titled sections.
 
+## Who this is for
+
+Students and graduates of Caltech Undergraduate Research (CALTECH) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Caltech Undergraduate Research resume template, Caltech Undergraduate Research resume, Caltech Undergraduate Research CV, CALTECH resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
